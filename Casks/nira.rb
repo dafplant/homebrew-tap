@@ -1,6 +1,6 @@
 cask "nira" do
-  version "1.0.0"
-  sha256 "REPLACE_WITH_SHA256"
+  version "0.1.0"
+  sha256 "453c07c6016e4839aa4cb1df8428c2c32073ceed3905160a2e0391325ffa2408"
 
   url "https://github.com/dafplant/Nira/releases/download/v#{version}/Nira-#{version}.dmg"
   name "Nira"
