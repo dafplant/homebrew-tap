@@ -4,7 +4,7 @@ cask "nira" do
 
   url "https://github.com/dafplant/Nira/releases/download/v#{version}/Nira-#{version}.dmg"
   name "Nira"
-  desc "Native macOS client for Jira Cloud boards"
+  desc "Native client for Jira Cloud boards"
   homepage "https://github.com/dafplant/Nira"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "nira" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Nira.app"
 
